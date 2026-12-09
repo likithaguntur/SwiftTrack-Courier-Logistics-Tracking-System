@@ -64,6 +64,38 @@ SwiftTrack/
 - GitHub: [likithaguntur](https://github.com/likithaguntur)
 - LinkedIn: [G. Likitha Sai](https://linkedin.com/in/likitha-sai-g-29b9b631a/)
 
+## Project Screenshots
+
+### 1. Admin Login
+![Admin Login](ScreenShots/loginPage.png)
+
+### 2. Dashboard
+![Dashboard](ScreenShots/dashboard.png)
+
+### 3. Shipment Management
+![Shipment Management](ScreenShots/Shipment.png)
+
+### 4. Track Shipment
+![Track Shipment](ScreenShots/trackShipment.png)
+
+### 5. Customer Management
+![Customer Management](ScreenShots/Customers.png)
+
+### 6. Delivery Agent Management
+![Delivery Agent Management](ScreenShots/deliveryAgent.png)
+
+### 7. Package Management
+![Package Management](ScreenShots/packageManagement.png)
+
+### 8. Payment Management
+![Payment Management](ScreenShots/Payement.png)
+
+### 9. Warehouse Management
+![Warehouse Management](ScreenShots/WareHouse.png)
+
+### 10. Tracking History
+![Tracking History](ScreenShots/trackingHistory.png)
+
 ## Project Status
 
 Completed
