@@ -1,0 +1,16 @@
+
+# Backend configuration - contains database password
+courier-tracking/src/main/resources/application.properties
+
+# Backend build files
+courier-tracking/target/
+
+# Frontend dependencies
+courier-frontend/node_modules/
+
+# Frontend build files
+courier-frontend/dist/
+
+# Environment files
+.env
+.env.*
